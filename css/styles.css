@@ -1,0 +1,296 @@
+@font-face {
+  font-family: Merriweather;
+  src: url("../fonts/Merriweather.ttf");
+}
+
+body {
+  margin: 0;
+  background-color: #050505;
+  color: #e5e7eb;
+}
+
+#container {
+  width: 90%;
+  margin: auto;
+}
+
+header,
+footer {
+  padding: 1em;
+}
+
+header {
+  background-color: #0a0a0a;
+  border-bottom: 2px solid #d4af37;
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.18);
+}
+
+h1,
+h2,
+h3 {
+  font-family: Merriweather, Georgia, serif;
+}
+
+p,
+a,
+button,
+nav,
+li {
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin: 0 0 0.5em 0;
+  font-size: 2em;
+}
+
+h2 {
+  color: #d4af37;
+  font-size: 1.8em;
+}
+
+h3 {
+  color: #ffffff;
+  font-size: 1.3em;
+}
+
+p,
+li {
+  color: #d1d5db;
+  font-size: 1.05em;
+  line-height: 1.6;
+}
+
+ul {
+  padding-left: 1.5em;
+}
+
+li {
+  margin-bottom: 0.5em;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+
+nav a {
+  padding: 0.75em;
+  text-align: center;
+  background-color: #111111;
+  border: 1px solid #333333;
+  font-size: 1em;
+
+  transition: background-color 0.3s ease,
+              color 0.3s ease,
+              transform 0.3s ease;
+}
+
+a:link,
+a:visited {
+  color: #d4af37;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #050505;
+  background-color: #d4af37;
+  transform: translateY(-2px);
+}
+
+a:active {
+  color: #ffffff;
+}
+
+.selected {
+  background-color: #d4af37;
+  color: #050505 !important;
+}
+
+main {
+  padding: 1em 0;
+}
+
+.home-grid,
+.project-grid,
+.interest-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1em;
+}
+
+.hero-text,
+.hero-image,
+.card,
+.panel,
+.project-card,
+.page-heading,
+.resume-image {
+  background-color: #111111;
+  padding: 1em;
+  border: 1px solid #333333;
+  box-shadow: 0 0 18px rgba(212, 175, 55, 0.12);
+}
+.resume-image {
+  max-width: 30em;
+  margin: 1em auto;
+}
+
+.hero-image img,
+.project-card img,
+.resume-image img {
+  display: block;
+  width: 100%;
+  height: 18em;
+  object-fit: contain;
+  border: 1px solid #d4af37;
+  background-color: #050505;
+}
+
+.card,
+.project-card,
+.panel,
+.page-heading,
+.hero-text,
+.hero-image,
+.resume-image {
+  border-radius: 8px;
+}
+
+.label {
+  color: #d4af37;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.9em;
+}
+
+.button,
+button {
+  display: inline-block;
+  padding: 0.75em 1em;
+  margin: 0.25em;
+  background-color: #111111;
+  color: #d4af37;
+  border: 1px solid #d4af37;
+  cursor: pointer;
+    transition: background-color 0.3s ease,
+              color 0.3s ease,
+              transform 0.3s ease;
+}
+
+.button:hover,
+button:hover {
+  background-color: #d4af37;
+  color: #050505;
+  transform: scale(1.03);
+}
+
+.anchor-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  margin-bottom: 1em;
+}
+
+.anchor-links a {
+  padding: 0.75em;
+  background-color: #111111;
+  border: 1px solid #333333;
+  text-align: center;
+}
+
+.job {
+  margin-bottom: 1.5em;
+  padding-bottom: 1em;
+  border-bottom: 1px solid #333333;
+}
+
+.job:last-child {
+  border-bottom: none;
+}
+
+.button-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+
+#career-output {
+  background-color: #050505;
+  border: 1px solid #333333;
+  padding: 1em;
+}
+
+video {
+  display: block;
+  max-width: 100%;
+  margin-top: 1em;
+  border: 1px solid #d4af37;
+}
+
+footer {
+  background-color: #0a0a0a;
+  border-top: 2px solid #d4af37;
+  text-align: center;
+  margin-top: 1em;
+}
+
+/* tablet */
+@media (min-width: 600px) {
+  nav {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  nav a {
+    flex: 1;
+  }
+
+  .home-grid,
+  .project-grid,
+  .interest-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .anchor-links {
+    flex-direction: row;
+  }
+
+  .anchor-links a {
+    flex: 1;
+  }
+
+  .button-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+/* desktop */
+@media (min-width: 900px) {
+  #container {
+    max-width: 72em;
+  }
+
+  .home-grid {
+    grid-template-columns: 2fr 1fr;
+  }
+
+  .hero-text {
+    grid-column: 1;
+  }
+
+  .hero-image {
+    grid-column: 2;
+  }
+
+  .card {
+    min-height: 10em;
+  }
+
+  .project-grid,
+  .interest-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

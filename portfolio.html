@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Data Portfolio | Omar Khan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <div id="container">
+
+    <header>
+      <h1><a href="index.html">Omar Khan</a></h1>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="resume.html">Résumé</a>
+        <a href="portfolio.html" class="selected">Data Portfolio</a>
+        <a href="interests.html">Career Interests</a>
+      </nav>
+    </header>
+
+    <main>
+
+      <section class="page-heading">
+        <h2>Regression & Multivariate Portfolio</h2>
+        <p>This portfolio includes projects from statistics, regression, forecasting, logistic regression, two-way ANOVA, and sports analytics. Each project focuses on turning statistical output into a clear business or research conclusion.</p>
+      </section>
+
+      <section class="anchor-links">
+        <a href="#housing">Housing</a>
+        <a href="#energy">Energy</a>
+        <a href="#logistic">Logistic</a>
+        <a href="#anova">ANOVA</a>
+        <a href="#sports">Sports</a>
+      </section>
+
+      <section class="project-grid">
+
+        <article id="housing" class="project-card">
+          <img
+            src="images/housing-480.jpeg"
+            srcset="images/housing-480.jpeg 1x, images/housing-960.jpeg 2x"
+            width="480"
+            height="320"
+            alt="Housing regression project image">
+
+          <h3>Housing Price Regression</h3>
+
+          <p>This project used regression analysis to study the relationship between housing characteristics and sale price. The model focused on how variables such as living area, property features, and transformations of sale price could improve interpretation.</p>
+
+          <ul>
+            <li>Used R and RStudio to build linear regression models.</li>
+            <li>Compared original and transformed variables.</li>
+            <li>Interpreted coefficients, p-values, residuals, and model fit.</li>
+            <li>Practiced explaining statistical output in economic terms.</li>
+          </ul>
+        </article>
+
+        <article id="energy" class="project-card">
+          <img
+            src="images/regression-480.jpeg"
+            srcset="images/regression-480.jpeg 1x, images/regression-960.jpeg 2x"
+            width="480"
+            height="320"
+            alt="Energy forecasting regression image">
+
+          <h3>Energy Forecasting</h3>
+
+          <p>This project predicted monthly U.S. residential natural gas consumption using seasonality, temperature, and lagged usage. The final model used a temperature and cosine interaction, a squared month term, and previous month usage.</p>
+
+          <ul>
+            <li>Created a lagged usage variable to capture month-to-month dependence.</li>
+            <li>Used a squared month term to model the seasonal pattern.</li>
+            <li>Used a temperature-seasonality interaction to capture changing usage patterns across the year.</li>
+            <li>Built a model with an adjusted R² of about 0.969.</li>
+          </ul>
+        </article>
+
+        <article id="logistic" class="project-card">
+          <img
+            src="images/statistics-480.jpeg"
+            srcset="images/statistics-480.jpeg 1x, images/statistics-960.jpeg 2x"
+            width="480"
+            height="320"
+            alt="Logistic regression project image">
+
+          <h3>Logistic Regression: Default Risk</h3>
+
+          <p>This project used logistic regression to predict credit default risk. The analysis showed that accuracy can be misleading when the outcome is rare, because a model can appear accurate while still missing many actual defaults.</p>
+
+          <ul>
+            <li>Studied the relationship among income, student status, balance, and default risk.</li>
+            <li>Used odds ratios to interpret the effect of balance on default likelihood.</li>
+            <li>Explained why student status looked riskier in raw averages but safer after controlling for balance.</li>
+            <li>Compared accuracy, sensitivity, specificity, and McFadden’s R².</li>
+            <li>Recommended lowering the classification threshold to catch more defaulters.</li>
+          </ul>
+        </article>
+
+        <article id="anova" class="project-card">
+          <img
+            src="images/anova-480.jpeg"
+            srcset="images/anova-480.jpeg 1x, images/anova-960.jpeg 2x"
+            width="480"
+            height="320"
+            alt="Two-way ANOVA interaction plot image">
+
+          <h3>Two-Way ANOVA: Advertisement Responses</h3>
+
+          <p>This project studied how reader responses to newspaper advertisements changed based on day of the week and newspaper section. The analysis used a two-way ANOVA with interaction.</p>
+
+          <ul>
+            <li>Tested whether response volume differed by day, section, or their combination.</li>
+            <li>Found a statistically significant interaction between day and section.</li>
+            <li>Explained why main effects should not be interpreted alone when the interaction is significant.</li>
+            <li>Concluded that Friday worked best for News and Sports, while Monday worked best for Business.</li>
+          </ul>
+        </article>
+
+        <article id="sports" class="project-card">
+          <img
+            src="images/sports-480.jpeg"
+            srcset="images/sports-480.jpeg 1x, images/sports-960.jpeg 2x"
+            width="480"
+            height="320"
+            alt="Sports analytics image">
+
+          <h3>Sports Analytics</h3>
+
+          <p>This project area connects basketball scouting with data analysis. I used player metrics, comparison models, and performance indicators to evaluate prospects and support agency decision-making.</p>
+
+          <ul>
+            <li>Analyzed D1 recruits using advanced scoring and player metrics.</li>
+            <li>Built recruiting decks for players and NCAA programs.</li>
+            <li>Connected player performance to business value and risk.</li>
+            <li>Used data to support sports agency strategy.</li>
+          </ul>
+        </article>
+
+      </section>
+
+      <section class="panel">
+        <h2>Portfolio Introduction Video</h2>
+
+        <p>This short video introduces the purpose of my portfolio and explains how finance, data science, and strategy connect across my projects.</p>
+
+        <video controls width="600">
+          <source src="media/intro.mp4" type="video/mp4">
+        </video>
+      </section>
+
+        <section class="panel">
+         <h2>Page Note</h2>
+         <p id="page-note">Click the button for a quick note about this page.</p>
+         <button id="note-button"> Show Note </button>
+       </section>
+
+
+    </main>
+
+    <footer>
+      <p>Omar Khan | Data Portfolio</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+  </div>
+</body>
+</html>
